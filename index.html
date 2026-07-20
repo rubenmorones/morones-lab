@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Morones Lab · Smart Therapeutics & Biofactories</title>
+  <meta name="description" content="Morones Lab at UANL engineers living systems and nanomaterials into smart therapeutics and microbial biofactories through synthetic biology and nanotechnology." />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Filtros SVG (duotono + grano), ocultos -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="duotone">
+        <feColorMatrix type="matrix" values="0.35 0.35 0.35 0 0  0.35 0.35 0.35 0 0  0.35 0.35 0.35 0 0  0 0 0 1 0" />
+        <feComponentTransfer color-interpolation-filters="sRGB">
+          <feFuncR type="table" tableValues="0.04 0.55" />
+          <feFuncG type="table" tableValues="0.09 0.72" />
+          <feFuncB type="table" tableValues="0.18 0.94" />
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Morones Lab home">
+        <span class="wordmark-main">Morones</span><span class="wordmark-sub">Lab</span><sup class="wordmark-ver">1.2</sup>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#research" data-i18n="nav.research">Research</a></li>
+          <li><a href="#publications" data-i18n="nav.publications">Publications</a></li>
+          <li class="nav-group">
+            <button class="nav-group-btn" type="button" aria-expanded="false" aria-haspopup="true" data-i18n="nav.production">Output</button>
+            <ul class="nav-dropdown">
+              <li><a href="#outreach" data-i18n="nav.outreach">Outreach</a></li>
+              <li><a href="#patents" data-i18n="nav.patents">Patents</a></li>
+            </ul>
+          </li>
+          <li class="nav-group">
+            <button class="nav-group-btn" type="button" aria-expanded="false" aria-haspopup="true" data-i18n="nav.career">Career</button>
+            <ul class="nav-dropdown">
+              <li><a href="#funding" data-i18n="nav.funding">Funding</a></li>
+              <li><a href="#awards" data-i18n="nav.awards">Awards</a></li>
+              <li><a href="#editorial" data-i18n="nav.editorial">Editorial</a></li>
+              <li><a href="#stays" data-i18n="nav.stays">Stays</a></li>
+            </ul>
+          </li>
+          <li><a href="#team" data-i18n="nav.team">Team</a></li>
+          <li><a href="#news" data-i18n="nav.news">News</a></li>
+          <li><a href="#join" data-i18n="nav.join">Join</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button class="toggle-btn lang-toggle" id="langToggle" aria-label="Change language"><span id="langLabel">ES</span></button>
+        <button class="toggle-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta" id="navCta" href="#join" data-i18n="nav.joinCta">Join the lab</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-photo" id="heroPhoto" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="wrap hero-inner">
+        <p class="hero-eyebrow mono" id="heroEyebrow">Synthetic Biology · Nanotechnology · UANL</p>
+        <h1 class="hero-title" id="heroTitle"></h1>
+        <p class="hero-sub" id="heroSub"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="heroJoin" href="#join" data-i18n="cta.join">Join the lab</a>
+          <a class="btn btn-ghost" href="#research" data-i18n="cta.research">Read our science</a>
+          <span class="recruiting-pill" id="recruitingPill"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STAT BAND ===================== -->
+    <section class="stat-band" id="statBand" aria-label="Lab at a glance">
+      <div class="wrap stat-row" id="statRow"></div>
+    </section>
+
+    <!-- ===================== ABOUT + PI ===================== -->
+    <section class="section about" id="about">
+      <div class="wrap about-inner">
+        <div class="about-lead">
+          <span class="kicker mono" data-i18n="about.kicker">01 · The lab</span>
+          <p class="about-body" id="aboutBody"></p>
+        </div>
+        <figure class="pi-card" id="piCard"></figure>
+      </div>
+    </section>
+
+    <!-- ===================== RESEARCH (bento) ===================== -->
+    <section class="section research" id="research">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="research.kicker">02 · Research</span>
+          <h2 class="section-title" data-i18n="research.title">What we work on</h2>
+        </header>
+        <div class="bento" id="researchBento"></div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PUBLICATION ===================== -->
+    <section class="section featured" id="featured">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="featured.kicker">Flagship work</span>
+          <h2 class="section-title" data-i18n="featured.title">Flagship research</h2>
+          <p class="section-sub" data-i18n="featured.sub">The lab's most-cited original research articles.</p>
+        </header>
+        <div id="featuredCard"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PUBLICATIONS ===================== -->
+    <section class="section publications" id="publications">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="pub.kicker">03 · Output</span>
+          <h2 class="section-title" data-i18n="pub.title">Publications</h2>
+        </header>
+        <div class="pub-controls">
+          <div class="pub-filters" id="pubFilters" role="group" aria-label="Filter publications"></div>
+          <span class="pub-count mono" id="pubCount"></span>
+        </div>
+        <div class="pub-list" id="pubList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== DIVULGACIÓN / OUTREACH ===================== -->
+    <section class="section outreach" id="outreach">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="outreach.kicker">Outreach</span>
+          <h2 class="section-title" data-i18n="outreach.title">Science communication</h2>
+        </header>
+        <div id="columnBanner"></div>
+        <div class="pub-list" id="outreachList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PATENTES ===================== -->
+    <section class="section patents" id="patents">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="patents.kicker">Intellectual property</span>
+          <h2 class="section-title" data-i18n="patents.title">Patents</h2>
+        </header>
+        <div class="pub-list" id="patentsList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== FINANCIAMIENTO ===================== -->
+    <section class="section funding" id="funding">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="funding.kicker">Funding</span>
+          <h2 class="section-title" data-i18n="funding.title">Grants &amp; funded projects</h2>
+        </header>
+        <div class="pub-list" id="fundingList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PREMIOS ===================== -->
+    <section class="section awards" id="awards">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="awards.kicker">Recognition</span>
+          <h2 class="section-title" data-i18n="awards.title">Awards &amp; honors</h2>
+        </header>
+        <div class="pub-list" id="awardsList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ROLES EDITORIALES ===================== -->
+    <section class="section editorial" id="editorial">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="editorial.kicker">Service</span>
+          <h2 class="section-title" data-i18n="editorial.title">Editorial &amp; service roles</h2>
+        </header>
+        <div class="pub-list" id="editorialList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ESTANCIAS ===================== -->
+    <section class="section stays" id="stays">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="stays.kicker">Global</span>
+          <h2 class="section-title" data-i18n="stays.title">International research stays</h2>
+        </header>
+        <div class="pub-list" id="staysList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWS ===================== -->
+    <section class="section news" id="news">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="news.kicker">04 · Updates</span>
+          <h2 class="section-title" data-i18n="news.title">News</h2>
+        </header>
+        <ul class="news-list" id="newsList"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== TEAM ===================== -->
+    <section class="section team" id="team">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="team.kicker">05 · People</span>
+          <h2 class="section-title" data-i18n="team.title">The team</h2>
+        </header>
+        <div id="teamGroups"></div>
+      </div>
+    </section>
+
+    <!-- ===================== JOIN ===================== -->
+    <section class="section join" id="join">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="kicker mono" data-i18n="join.kicker">06 · Join</span>
+          <h2 class="section-title" data-i18n="join.title">Join the lab</h2>
+        </header>
+        <div class="join-inner">
+          <div class="join-lead-col">
+            <p class="join-status mono" id="joinStatus"></p>
+            <p class="join-intro" id="joinIntro"></p>
+          </div>
+          <div class="join-pathways" id="joinPathways"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AFFILIATIONS ===================== -->
+    <section class="section affiliations" id="affiliations">
+      <div class="wrap">
+        <span class="kicker mono" data-i18n="affil.kicker">Part of</span>
+        <ul class="affil-row" id="affilRow"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-inner">
+        <div class="contact-info">
+          <span class="kicker mono" data-i18n="contact.kicker">07 · Contact</span>
+          <h2 class="section-title" data-i18n="contact.title">Get in touch</h2>
+          <dl class="contact-details" id="contactDetails"></dl>
+        </div>
+        <div class="contact-cta" id="contactCta"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand-lockup" href="#top" aria-label="Morones Lab — Smart Therapeutics & Biofactories">
+        <span class="wordmark wordmark-sm">
+          <span class="wordmark-main">Morones</span><span class="wordmark-sub">Lab</span><sup class="wordmark-ver">1.2</sup>
+        </span>
+        <span class="wordmark-tagline">Smart Therapeutics &amp; Biofactories</span>
+      </a>
+      <p class="footer-meta">
+        <span id="footerInst"></span><br />
+        <span class="footer-copy">© <span id="footerYear"></span> Morones Lab</span>
+        <span class="footer-updated mono" id="footerUpdated"></span>
+      </p>
+      <ul class="footer-social" id="footerSocial"></ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/pubimages.js?v=2"></script>
+  <script src="assets/js/data.js?v=2"></script>
+  <script src="assets/js/main.js?v=2"></script>
+</body>
+</html>
