@@ -2,3 +2,6 @@
 *.log
 Thumbs.db
 ._*
+
+# GitHub CLI local (no publicar)
+.tools/
