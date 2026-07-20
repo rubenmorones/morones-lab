@@ -17,7 +17,12 @@ Todo el contenido vive en un solo archivo, así que puedes ir agregando datos si
 | Texto "sobre el laboratorio" | `about` |
 | Números del laboratorio (contadores) | `stats` |
 | Líneas de investigación (bento) | `research` |
-| Publicaciones (con abstract + descripción) | `publications` |
+| **Trabajos insignia** (más citados) | se arman solos: los `publications` con campo `citations: N` |
+| Publicaciones (cuadrícula) | `publications` |
+| **Columna "La Ingeniería de lo Cotidiano"** | `column` (edita `entries` para agregar entregas) |
+| Divulgación | `outreach` |
+| Patentes | `patents` |
+| Financiamiento / Premios / Editorial / Estancias | `funding` · `awards` · `editorial` · `stays` |
 | Noticias | `news` |
 | Integrantes del equipo | `team` |
 | Reclutamiento (Únete) | `join` |
@@ -29,9 +34,15 @@ Para agregar algo, **copia un bloque existente, pégalo y cambia el contenido.**
 lleva comentarios que te dicen qué va en cada campo. Los textos en dos idiomas usan
 `{ en: "...", es: "..." }`; los nombres, títulos de artículos y DOIs no se traducen.
 
-**Publicaciones:** cada una acepta `abstract` (se muestra en un desplegable "Resumen"),
-`description` bilingüe (blurb corto), `tags` (para los filtros) y `featured: true`
-(insignia + una se destaca arriba en grande). Se agrupan y ordenan por año solas.
+**Publicaciones:** se muestran en cuadrícula (las 9 más recientes; el botón
+"Ver todos los artículos" despliega el resto). Cada una acepta `doi`, `image`
+(nombre de archivo en `assets/img/pubthumbs/`; si no, se usa un placeholder con el
+nombre de la revista), `tags` (para los filtros), `press` (cobertura) y
+`citations: N` (con esto entra a **Trabajos insignia**, ordenados por citas).
+
+> **Al actualizar el sitio**, sube el número de versión de los assets en `index.html`
+> (busca `?v=2` en las etiquetas de `styles.css`/`data.js`/`main.js` y ponlo `?v=3`, etc.).
+> Eso obliga a los navegadores a cargar la versión nueva en vez de la de caché.
 
 ### Fotos
 Pon las imágenes (integrantes, tu foto, foto del hero) en `assets/img/` y escribe el nombre
